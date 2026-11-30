@@ -53,7 +53,6 @@ function checkUrl(string $url, int $timeout): array
         curl_exec($curl);
         $error = curl_error($curl);
         $status = curl_getinfo($curl, CURLINFO_RESPONSE_CODE);
-        curl_close($curl);
         $result['status'] = $status > 0 ? $status : null;
         $result['error'] = $error !== '' ? $error : null;
     } else {
