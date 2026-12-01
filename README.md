@@ -9,7 +9,7 @@ Practical PHP automation scripts, one useful addition per day.
 * Run `python3 tools/validate_catalog.py` before committing.
 * Network and file operations must expose timeouts and return structured results.
 
-## Current script
+## Scripts
 
 `check-urls.php` checks one or more URLs and returns status, latency, and error details as JSON.
 
@@ -17,6 +17,12 @@ Practical PHP automation scripts, one useful addition per day.
 php ./scripts/check-urls.php \
   --url=https://example.com \
   --url=https://www.php.net
+```
+
+`summarize-csv.php` reports CSV columns, row counts, blank values, and malformed rows as JSON without modifying the input file.
+
+```bash
+php ./scripts/summarize-csv.php --file=./report.csv --timeout=10
 ```
 
 ## Catalog

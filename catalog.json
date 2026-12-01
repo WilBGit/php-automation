@@ -13,6 +13,17 @@
       "created_at": "2026-11-30",
       "tags": ["http", "monitoring", "health-check", "json"],
       "sha256": "abc9ecd6a7bb95ba2e25d2a96b403e3a691be832c2d7aa59564a4144ab1df092"
+    },
+    {
+      "id": "php-20261201-001",
+      "slug": "summarize-csv",
+      "title": "Summarize CSV data quality",
+      "purpose": "Summarize CSV columns, row counts, blank values, and malformed rows as structured JSON",
+      "script": "scripts/summarize-csv.php",
+      "created_at": "2026-12-01",
+      "tags": ["csv", "data-quality", "reporting", "json"],
+      "dedupe_key": "csv-data-summary",
+      "sha256": "c177f210467467244668bbfb113c8d2389c5736ffea62fe334771804c813b3a5"
     }
   ]
 }
