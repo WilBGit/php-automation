@@ -24,6 +24,17 @@
       "tags": ["csv", "data-quality", "reporting", "json"],
       "dedupe_key": "csv-data-summary",
       "sha256": "c177f210467467244668bbfb113c8d2389c5736ffea62fe334771804c813b3a5"
+    },
+    {
+      "id": "php-20261202-001",
+      "slug": "json-records-to-csv",
+      "title": "Convert JSON records to CSV",
+      "purpose": "Convert an array of JSON objects into CSV on standard output with stable field selection and no source-file changes",
+      "script": "scripts/json-records-to-csv.php",
+      "created_at": "2026-12-02",
+      "tags": ["json", "csv", "conversion", "data"],
+      "dedupe_key": "json-record-csv-conversion",
+      "sha256": "ca997e9e595873de7c2d9c49649272db6d53aa1035cf6980f8ec532c24cc4f95"
     }
   ]
 }

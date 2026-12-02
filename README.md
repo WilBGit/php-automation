@@ -25,6 +25,12 @@ php ./scripts/check-urls.php \
 php ./scripts/summarize-csv.php --file=./report.csv --timeout=10
 ```
 
+`json-records-to-csv.php` converts an array of JSON objects to CSV on standard output. It reads the source file without modifying it and can take an explicit field order.
+
+```bash
+php ./scripts/json-records-to-csv.php --file=./records.json --fields=name,email
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
