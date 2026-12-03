@@ -31,6 +31,12 @@ php ./scripts/summarize-csv.php --file=./report.csv --timeout=10
 php ./scripts/json-records-to-csv.php --file=./records.json --fields=name,email
 ```
 
+`find-large-files.php` scans a directory with a bounded timeout and reports files at or above a size threshold without modifying them.
+
+```bash
+php ./scripts/find-large-files.php --directory=./project --min-size=104857600 --top=20
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

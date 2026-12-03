@@ -35,6 +35,17 @@
       "tags": ["json", "csv", "conversion", "data"],
       "dedupe_key": "json-record-csv-conversion",
       "sha256": "ca997e9e595873de7c2d9c49649272db6d53aa1035cf6980f8ec532c24cc4f95"
+    },
+    {
+      "id": "php-20261203-001",
+      "slug": "find-large-files",
+      "title": "Find large files",
+      "purpose": "Scan a directory with a bounded timeout and report files at or above a size threshold without modifying them",
+      "script": "scripts/find-large-files.php",
+      "created_at": "2026-12-03",
+      "tags": ["files", "storage", "diagnostics", "reporting"],
+      "dedupe_key": "large-file-report",
+      "sha256": "fb8fd794982018a766b1ed75e528cdc3952b556a6c0a67f784970a147c7fc9c8"
     }
   ]
 }
