@@ -46,6 +46,17 @@
       "tags": ["files", "storage", "diagnostics", "reporting"],
       "dedupe_key": "large-file-report",
       "sha256": "fb8fd794982018a766b1ed75e528cdc3952b556a6c0a67f784970a147c7fc9c8"
+    },
+    {
+      "id": "php-20261204-001",
+      "slug": "summarize-http-access-log",
+      "title": "Summarize HTTP access logs",
+      "purpose": "Read common or combined HTTP access logs and report status, method, response byte, and top path counts without modifying the log",
+      "script": "scripts/summarize-http-access-log.php",
+      "created_at": "2026-12-04",
+      "tags": ["http", "logs", "reporting", "monitoring"],
+      "dedupe_key": "http-access-log-summary",
+      "sha256": "f72b34f17a323c92aba7aaa78c49fc06fd6c44c977a9dd054308b6aff2f12ecc"
     }
   ]
 }

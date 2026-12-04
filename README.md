@@ -37,6 +37,12 @@ php ./scripts/json-records-to-csv.php --file=./records.json --fields=name,email
 php ./scripts/find-large-files.php --directory=./project --min-size=104857600 --top=20
 ```
 
+`summarize-http-access-log.php` summarizes common or combined HTTP access logs by status, method, response bytes, and most-requested paths without modifying the log.
+
+```bash
+php ./scripts/summarize-http-access-log.php --file=./access.log --top=20 --timeout=30
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
