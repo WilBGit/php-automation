@@ -43,6 +43,12 @@ php ./scripts/find-large-files.php --directory=./project --min-size=104857600 --
 php ./scripts/summarize-http-access-log.php --file=./access.log --top=20 --timeout=30
 ```
 
+`summarize-git-commits.php` reads local Git history and reports commit, author, file-change, and line-change totals without modifying the repository.
+
+```bash
+php ./scripts/summarize-git-commits.php --repository=./project --since=2026-01-01 --top=20
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

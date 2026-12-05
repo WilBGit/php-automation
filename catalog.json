@@ -57,6 +57,17 @@
       "tags": ["http", "logs", "reporting", "monitoring"],
       "dedupe_key": "http-access-log-summary",
       "sha256": "f72b34f17a323c92aba7aaa78c49fc06fd6c44c977a9dd054308b6aff2f12ecc"
+    },
+    {
+      "id": "php-20261205-001",
+      "slug": "summarize-git-commits",
+      "title": "Summarize Git commit activity",
+      "purpose": "Read local Git history within optional date bounds and report commits, authors, changed files, and line totals without modifying the repository",
+      "script": "scripts/summarize-git-commits.php",
+      "created_at": "2026-12-05",
+      "tags": ["git", "developer", "reporting", "history"],
+      "dedupe_key": "git-commit-activity-summary",
+      "sha256": "f3be062ff854e060df95277e69d3670ca000890264d1abc4de0ed933e662fbb8"
     }
   ]
 }
