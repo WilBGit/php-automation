@@ -49,6 +49,12 @@ php ./scripts/summarize-http-access-log.php --file=./access.log --top=20 --timeo
 php ./scripts/summarize-git-commits.php --repository=./project --since=2026-01-01 --top=20
 ```
 
+`report-php-runtime-configuration.php` reports PHP, Zend, SAPI, operating-system, extension, and allowlisted INI details without exposing environment values or file paths and without changing runtime settings.
+
+```bash
+php ./scripts/report-php-runtime-configuration.php --extension=curl --extension=openssl
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

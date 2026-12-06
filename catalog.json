@@ -68,6 +68,17 @@
       "tags": ["git", "developer", "reporting", "history"],
       "dedupe_key": "git-commit-activity-summary",
       "sha256": "f3be062ff854e060df95277e69d3670ca000890264d1abc4de0ed933e662fbb8"
+    },
+    {
+      "id": "php-20261206-001",
+      "slug": "report-php-runtime-configuration",
+      "title": "Report PHP runtime configuration",
+      "purpose": "Report PHP runtime details, loaded extensions, and allowlisted INI settings without exposing environment values or changing runtime settings",
+      "script": "scripts/report-php-runtime-configuration.php",
+      "created_at": "2026-12-06",
+      "tags": ["php", "runtime", "configuration", "diagnostics"],
+      "dedupe_key": "php-runtime-configuration-report",
+      "sha256": "ca58808c0172cfa12b1f71d01c563f6d5a756c14068b78537aedac8bbaee9279"
     }
   ]
 }
