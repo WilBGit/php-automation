@@ -55,6 +55,12 @@ php ./scripts/summarize-git-commits.php --repository=./project --since=2026-01-0
 php ./scripts/report-php-runtime-configuration.php --extension=curl --extension=openssl
 ```
 
+`audit-tls-certificate-expiry.php` inspects local PEM, CRT, CER, or DER certificate files and reports public validity metadata. It flags expired or soon-to-expire certificates, never emits certificate contents or private keys, and applies a scan timeout.
+
+```bash
+php ./scripts/audit-tls-certificate-expiry.php --directory=./certs --recursive --days=30 --timeout=30
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

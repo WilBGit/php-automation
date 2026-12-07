@@ -79,6 +79,17 @@
       "tags": ["php", "runtime", "configuration", "diagnostics"],
       "dedupe_key": "php-runtime-configuration-report",
       "sha256": "ca58808c0172cfa12b1f71d01c563f6d5a756c14068b78537aedac8bbaee9279"
+    },
+    {
+      "id": "php-20261207-001",
+      "slug": "audit-tls-certificate-expiry",
+      "title": "Audit local TLS certificate expiry",
+      "purpose": "Inspect local X.509 certificate files, report public validity metadata, and flag expired or soon-to-expire certificates without changing files or emitting private keys",
+      "script": "scripts/audit-tls-certificate-expiry.php",
+      "created_at": "2026-12-07",
+      "tags": ["tls", "certificates", "security", "monitoring"],
+      "dedupe_key": "tls-certificate-expiry-audit",
+      "sha256": "e9ab45400a91c89a1e8190602ce68adf94a463d89c269964a06eb274afdb308a"
     }
   ]
 }
