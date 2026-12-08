@@ -90,6 +90,17 @@
       "tags": ["tls", "certificates", "security", "monitoring"],
       "dedupe_key": "tls-certificate-expiry-audit",
       "sha256": "e9ab45400a91c89a1e8190602ce68adf94a463d89c269964a06eb274afdb308a"
+    },
+    {
+      "id": "php-20261208-001",
+      "slug": "audit-xml-document-structure",
+      "title": "Audit XML document structure",
+      "purpose": "Validate XML documents and report bounded element, attribute, depth, and name-frequency metadata without emitting document values or modifying files",
+      "script": "scripts/audit-xml-document-structure.php",
+      "created_at": "2026-12-08",
+      "tags": ["xml", "validation", "data-quality", "reporting"],
+      "dedupe_key": "xml-document-structure-audit",
+      "sha256": "6e9d6ec78ffdbf312ecbd53216ffcc559a8b3ab77e8be9579b12176fe910e747"
     }
   ]
 }

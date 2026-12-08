@@ -61,6 +61,12 @@ php ./scripts/report-php-runtime-configuration.php --extension=curl --extension=
 php ./scripts/audit-tls-certificate-expiry.php --directory=./certs --recursive --days=30 --timeout=30
 ```
 
+`audit-xml-document-structure.php` validates XML documents and reports bounded element, attribute, depth, and name-frequency metadata without emitting document values or modifying files. It uses XMLReader with network access disabled and applies a scan timeout.
+
+```bash
+php ./scripts/audit-xml-document-structure.php --directory=./xml --recursive --top=20 --timeout=30
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
