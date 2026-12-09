@@ -101,6 +101,17 @@
       "tags": ["xml", "validation", "data-quality", "reporting"],
       "dedupe_key": "xml-document-structure-audit",
       "sha256": "6e9d6ec78ffdbf312ecbd53216ffcc559a8b3ab77e8be9579b12176fe910e747"
+    },
+    {
+      "id": "php-20261209-001",
+      "slug": "audit-composer-lock-files",
+      "title": "Audit Composer lock files",
+      "purpose": "Inspect Composer lock files for JSON validity, package duplicate names, required metadata, and dependency counts without changing files",
+      "script": "scripts/audit-composer-lock-files.php",
+      "created_at": "2026-12-09",
+      "tags": ["composer", "dependencies", "json", "validation", "php"],
+      "dedupe_key": "composer-lock-package-audit",
+      "sha256": "b5257cab1f1c032a332db33544fc18c5f9c3018649b8350d945431644b4f2087"
     }
   ]
 }

@@ -67,6 +67,12 @@ php ./scripts/audit-tls-certificate-expiry.php --directory=./certs --recursive -
 php ./scripts/audit-xml-document-structure.php --directory=./xml --recursive --top=20 --timeout=30
 ```
 
+`audit-composer-lock-files.php` validates Composer lock JSON and reports package counts, duplicate names, missing metadata, and package type totals without emitting versions or changing files.
+
+```bash
+php ./scripts/audit-composer-lock-files.php --directory=./projects --recursive --top=20 --timeout=30
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
