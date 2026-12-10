@@ -73,6 +73,12 @@ php ./scripts/audit-xml-document-structure.php --directory=./xml --recursive --t
 php ./scripts/audit-composer-lock-files.php --directory=./projects --recursive --top=20 --timeout=30
 ```
 
+`audit-json-lines.php` validates line-delimited JSON records, reports malformed or non-object lines, and summarizes field type consistency without emitting record values. It supports bounded file size and scan time.
+
+```bash
+php ./scripts/audit-json-lines.php --directory=./data --recursive --top=20 --timeout=30
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

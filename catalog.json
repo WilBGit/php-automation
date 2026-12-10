@@ -112,6 +112,17 @@
       "tags": ["composer", "dependencies", "json", "validation", "php"],
       "dedupe_key": "composer-lock-package-audit",
       "sha256": "b5257cab1f1c032a332db33544fc18c5f9c3018649b8350d945431644b4f2087"
+    },
+    {
+      "id": "php-20261210-001",
+      "slug": "audit-json-lines",
+      "title": "Audit JSON Lines files",
+      "purpose": "Validate line-delimited JSON records, report malformed or non-object lines, and summarize field type consistency without emitting record values",
+      "script": "scripts/audit-json-lines.php",
+      "created_at": "2026-12-10",
+      "tags": ["json", "jsonl", "ndjson", "validation", "data-quality"],
+      "dedupe_key": "json-lines-structure-audit",
+      "sha256": "2ddae1d69d0b90057676415d01fe402870b54f913e3e1a59ad5e4c7024761b2f"
     }
   ]
 }
