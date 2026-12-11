@@ -123,6 +123,17 @@
       "tags": ["json", "jsonl", "ndjson", "validation", "data-quality"],
       "dedupe_key": "json-lines-structure-audit",
       "sha256": "2ddae1d69d0b90057676415d01fe402870b54f913e3e1a59ad5e4c7024761b2f"
+    },
+    {
+      "id": "php-20261211-001",
+      "slug": "audit-file-name-portability",
+      "title": "Audit file-name portability",
+      "purpose": "Scan bounded file and directory names for common Windows portability issues and report findings without modifying files",
+      "script": "scripts/audit-file-name-portability.php",
+      "created_at": "2026-12-11",
+      "tags": ["files", "portability", "windows", "validation", "diagnostics"],
+      "dedupe_key": "file-name-portability-audit",
+      "sha256": "acc4a5a85b3a63d32faacfc401eabaa6dbbe79a96f40c4ea0e424af835c197a3"
     }
   ]
 }

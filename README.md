@@ -79,6 +79,12 @@ php ./scripts/audit-composer-lock-files.php --directory=./projects --recursive -
 php ./scripts/audit-json-lines.php --directory=./data --recursive --top=20 --timeout=30
 ```
 
+`audit-file-name-portability.php` scans bounded file and directory names for common Windows portability issues such as reserved names, invalid characters, trailing spaces or dots, and long paths. It never modifies files and applies a scan timeout.
+
+```bash
+php ./scripts/audit-file-name-portability.php --directory=./project --recursive --max-findings=20 --timeout=30
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
