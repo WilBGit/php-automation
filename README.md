@@ -85,6 +85,12 @@ php ./scripts/audit-json-lines.php --directory=./data --recursive --top=20 --tim
 php ./scripts/audit-file-name-portability.php --directory=./project --recursive --max-findings=20 --timeout=30
 ```
 
+`audit-icalendar-files.php` validates bounded iCalendar files for balanced components, required calendar and event properties, duplicate component UIDs, and malformed date properties without emitting event values or modifying files.
+
+```bash
+php ./scripts/audit-icalendar-files.php --directory=./calendars --recursive --max-findings=20 --timeout=30
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

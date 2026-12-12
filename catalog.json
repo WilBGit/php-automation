@@ -134,6 +134,17 @@
       "tags": ["files", "portability", "windows", "validation", "diagnostics"],
       "dedupe_key": "file-name-portability-audit",
       "sha256": "acc4a5a85b3a63d32faacfc401eabaa6dbbe79a96f40c4ea0e424af835c197a3"
+    },
+    {
+      "id": "php-20261212-001",
+      "slug": "audit-icalendar-files",
+      "title": "Audit iCalendar file structure",
+      "purpose": "Validate bounded iCalendar files for balanced components, required calendar and event properties, duplicate component UIDs, and malformed date properties without emitting event values or modifying files",
+      "script": "scripts/audit-icalendar-files.php",
+      "created_at": "2026-12-12",
+      "tags": ["icalendar", "calendar", "validation", "data-quality", "reporting"],
+      "dedupe_key": "icalendar-structure-audit",
+      "sha256": "ee83f6892fbfda8dce4ad099a39984a3ad3452a5dcc1c1f17774d30e2d79dc56"
     }
   ]
 }
