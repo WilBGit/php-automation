@@ -91,6 +91,12 @@ php ./scripts/audit-file-name-portability.php --directory=./project --recursive 
 php ./scripts/audit-icalendar-files.php --directory=./calendars --recursive --max-findings=20 --timeout=30
 ```
 
+`calculate-business-day-deadline.php` counts weekdays after the start date, skipping each `--holiday` supplied. This PHP 8 example returns a due date of `2026-01-08`.
+
+```bash
+php ./scripts/calculate-business-day-deadline.php --start=2026-01-02 --days=3 --holiday=2026-01-05
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
