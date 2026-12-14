@@ -156,6 +156,17 @@
       "tags": ["business-days", "deadlines", "scheduling", "holidays"],
       "dedupe_key": "business-day-deadline",
       "sha256": "9f156e5cfb963608f807ee1ba454658edfeb6b1afa7e6d886d389484a15fa538"
+    },
+    {
+      "id": "php-20261214-001",
+      "slug": "audit-sql-migration-risks",
+      "title": "Audit SQL migrations for destructive operations",
+      "purpose": "Read a bounded local SQL file and flag DROP, TRUNCATE, and DELETE FROM statements without a WHERE clause while ignoring comments and literals and never executing SQL",
+      "script": "scripts/audit-sql-migration-risks.php",
+      "created_at": "2026-12-14",
+      "tags": ["sql", "database", "migrations", "safety", "review"],
+      "dedupe_key": "sql-destructive-operation-audit",
+      "sha256": "cafa42b420c9afdff9f285974cbee8e37fd5064c326fd4daaa09219e751e3dde"
     }
   ]
 }

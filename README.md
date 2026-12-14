@@ -97,6 +97,12 @@ php ./scripts/audit-icalendar-files.php --directory=./calendars --recursive --ma
 php ./scripts/calculate-business-day-deadline.php --start=2026-01-02 --days=3 --holiday=2026-01-05
 ```
 
+`audit-sql-migration-risks.php` flags `DROP`, `TRUNCATE`, and `DELETE FROM` without `WHERE` in a local SQL file. This is a heuristic review only; the script never executes SQL or changes the file.
+
+```bash
+php ./scripts/audit-sql-migration-risks.php --file=./migration.sql --timeout=30
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
