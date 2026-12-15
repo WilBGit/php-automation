@@ -167,6 +167,17 @@
       "tags": ["sql", "database", "migrations", "safety", "review"],
       "dedupe_key": "sql-destructive-operation-audit",
       "sha256": "cafa42b420c9afdff9f285974cbee8e37fd5064c326fd4daaa09219e751e3dde"
+    },
+    {
+      "id": "php-20261215-001",
+      "slug": "audit-php-deprecated-functions",
+      "title": "Audit PHP source for deprecated built-in calls",
+      "purpose": "Use PHP tokens to find calls to selected removed or deprecated built-in functions while ignoring comments and string contents and leaving source files unchanged",
+      "script": "scripts/audit-php-deprecated-functions.php",
+      "created_at": "2026-12-15",
+      "tags": ["php", "compatibility", "static-analysis", "migration", "audit"],
+      "dedupe_key": "php-deprecated-function-call-audit",
+      "sha256": "14813c3ae9de5e89ab13ba9f5f988cfd49f43db92da6fd32154f5b42901997d3"
     }
   ]
 }

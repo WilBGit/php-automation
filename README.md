@@ -103,6 +103,12 @@ php ./scripts/calculate-business-day-deadline.php --start=2026-01-02 --days=3 --
 php ./scripts/audit-sql-migration-risks.php --file=./migration.sql --timeout=30
 ```
 
+`audit-php-deprecated-functions.php` uses PHP's tokenizer to find calls to a focused list of removed or deprecated built-ins. It ignores comments and strings; same-named user functions can still be reported.
+
+```bash
+php ./scripts/audit-php-deprecated-functions.php --file=./legacy.php --timeout=30
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
