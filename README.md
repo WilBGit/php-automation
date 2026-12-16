@@ -109,6 +109,12 @@ php ./scripts/audit-sql-migration-risks.php --file=./migration.sql --timeout=30
 php ./scripts/audit-php-deprecated-functions.php --file=./legacy.php --timeout=30
 ```
 
+`audit-file-mime-types.php` compares common file extensions with detected MIME types. It is a read-only heuristic, skips symlinks and unsupported extensions, and does not emit file contents.
+
+```bash
+php ./scripts/audit-file-mime-types.php --directory=./uploads --recursive --max-files=1000 --timeout=30
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

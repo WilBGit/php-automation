@@ -178,6 +178,17 @@
       "tags": ["php", "compatibility", "static-analysis", "migration", "audit"],
       "dedupe_key": "php-deprecated-function-call-audit",
       "sha256": "14813c3ae9de5e89ab13ba9f5f988cfd49f43db92da6fd32154f5b42901997d3"
+    },
+    {
+      "id": "php-20261216-001",
+      "slug": "audit-file-mime-types",
+      "title": "Audit file extensions against detected MIME types",
+      "purpose": "Compare a focused set of common local file extensions with detected MIME types and report mismatches without modifying files or emitting contents",
+      "script": "scripts/audit-file-mime-types.php",
+      "created_at": "2026-12-16",
+      "tags": ["files", "mime-types", "validation", "security", "audit"],
+      "dedupe_key": "file-extension-mime-audit",
+      "sha256": "80ea32884fcb4cccb971d1a418eb4214f5c64c87f730b7ee06b1a4a21a1f3243"
     }
   ]
 }
