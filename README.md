@@ -115,6 +115,12 @@ php ./scripts/audit-php-deprecated-functions.php --file=./legacy.php --timeout=3
 php ./scripts/audit-file-mime-types.php --directory=./uploads --recursive --max-files=1000 --timeout=30
 ```
 
+`audit-csv-formula-injection.php` reports CSV cells with spreadsheet formula-like prefixes by row and column without printing cell contents or modifying the file.
+
+```bash
+php ./scripts/audit-csv-formula-injection.php --file=./export.csv --timeout=30
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
