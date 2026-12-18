@@ -200,6 +200,17 @@
       "tags": ["csv", "spreadsheet", "security", "formula-injection", "audit"],
       "dedupe_key": "csv-spreadsheet-formula-injection-audit",
       "sha256": "031e87325fafeba9a8bca92d16b7a493d689883f6c24a96b23c6c3b6f704582e"
+    },
+    {
+      "id": "php-20261218-001",
+      "slug": "audit-htaccess-listing-directives",
+      "title": "Audit Apache htaccess listing directives",
+      "purpose": "Read a bounded local Apache .htaccess file and flag directives that may enable directory listings or server signatures without modifying or evaluating configuration",
+      "script": "scripts/audit-htaccess-listing-directives.php",
+      "created_at": "2026-12-18",
+      "tags": ["apache", "htaccess", "security", "configuration", "audit"],
+      "dedupe_key": "apache-htaccess-listing-directive-audit",
+      "sha256": "40eee45ed40b1172d8b6eabdbe2aa7354d2131084176c8e79568ae3f8b36230c"
     }
   ]
 }

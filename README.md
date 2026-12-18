@@ -121,6 +121,12 @@ php ./scripts/audit-file-mime-types.php --directory=./uploads --recursive --max-
 php ./scripts/audit-csv-formula-injection.php --file=./export.csv --timeout=30
 ```
 
+`audit-htaccess-listing-directives.php` reports local `.htaccess` directives that may enable directory listings or server signatures. It is a bounded lexical review and does not evaluate inherited Apache configuration.
+
+```bash
+php ./scripts/audit-htaccess-listing-directives.php --file=./public/.htaccess
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
