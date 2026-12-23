@@ -211,6 +211,17 @@
       "tags": ["apache", "htaccess", "security", "configuration", "audit"],
       "dedupe_key": "apache-htaccess-listing-directive-audit",
       "sha256": "40eee45ed40b1172d8b6eabdbe2aa7354d2131084176c8e79568ae3f8b36230c"
+    },
+    {
+      "id": "php-20261223-001",
+      "slug": "audit-robots-txt-directives",
+      "title": "Audit robots.txt directives",
+      "purpose": "Read a bounded local robots.txt file and report malformed, unknown, duplicate, or misplaced directives without fetching URLs or modifying the file",
+      "script": "scripts/audit-robots-txt-directives.php",
+      "created_at": "2026-12-23",
+      "tags": ["robots-txt", "web", "validation", "security", "audit"],
+      "dedupe_key": "robots-txt-directive-audit",
+      "sha256": "0f7bb237a8d38e06b758f0cc968d056855888d2bfb40cbb26dcfddb153dadede"
     }
   ]
 }

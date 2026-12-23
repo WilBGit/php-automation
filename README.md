@@ -127,6 +127,12 @@ php ./scripts/audit-csv-formula-injection.php --file=./export.csv --timeout=30
 php ./scripts/audit-htaccess-listing-directives.php --file=./public/.htaccess
 ```
 
+`audit-robots-txt-directives.php` reports malformed, unknown, duplicate, or misplaced directives in a local `robots.txt` file. It is a bounded lexical review and never fetches URLs.
+
+```bash
+php ./scripts/audit-robots-txt-directives.php --file=./public/robots.txt
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
