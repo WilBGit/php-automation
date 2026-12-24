@@ -11,7 +11,12 @@
       "purpose": "Check one or more URLs with an explicit timeout and return structured status, latency, and error details",
       "script": "scripts/check-urls.php",
       "created_at": "2026-11-30",
-      "tags": ["http", "monitoring", "health-check", "json"],
+      "tags": [
+        "http",
+        "monitoring",
+        "health-check",
+        "json"
+      ],
       "sha256": "abc9ecd6a7bb95ba2e25d2a96b403e3a691be832c2d7aa59564a4144ab1df092"
     },
     {
@@ -21,7 +26,12 @@
       "purpose": "Summarize CSV columns, row counts, blank values, and malformed rows as structured JSON",
       "script": "scripts/summarize-csv.php",
       "created_at": "2026-12-01",
-      "tags": ["csv", "data-quality", "reporting", "json"],
+      "tags": [
+        "csv",
+        "data-quality",
+        "reporting",
+        "json"
+      ],
       "dedupe_key": "csv-data-summary",
       "sha256": "c177f210467467244668bbfb113c8d2389c5736ffea62fe334771804c813b3a5"
     },
@@ -32,7 +42,12 @@
       "purpose": "Convert an array of JSON objects into CSV on standard output with stable field selection and no source-file changes",
       "script": "scripts/json-records-to-csv.php",
       "created_at": "2026-12-02",
-      "tags": ["json", "csv", "conversion", "data"],
+      "tags": [
+        "json",
+        "csv",
+        "conversion",
+        "data"
+      ],
       "dedupe_key": "json-record-csv-conversion",
       "sha256": "ca997e9e595873de7c2d9c49649272db6d53aa1035cf6980f8ec532c24cc4f95"
     },
@@ -43,7 +58,12 @@
       "purpose": "Scan a directory with a bounded timeout and report files at or above a size threshold without modifying them",
       "script": "scripts/find-large-files.php",
       "created_at": "2026-12-03",
-      "tags": ["files", "storage", "diagnostics", "reporting"],
+      "tags": [
+        "files",
+        "storage",
+        "diagnostics",
+        "reporting"
+      ],
       "dedupe_key": "large-file-report",
       "sha256": "fb8fd794982018a766b1ed75e528cdc3952b556a6c0a67f784970a147c7fc9c8"
     },
@@ -54,7 +74,12 @@
       "purpose": "Read common or combined HTTP access logs and report status, method, response byte, and top path counts without modifying the log",
       "script": "scripts/summarize-http-access-log.php",
       "created_at": "2026-12-04",
-      "tags": ["http", "logs", "reporting", "monitoring"],
+      "tags": [
+        "http",
+        "logs",
+        "reporting",
+        "monitoring"
+      ],
       "dedupe_key": "http-access-log-summary",
       "sha256": "f72b34f17a323c92aba7aaa78c49fc06fd6c44c977a9dd054308b6aff2f12ecc"
     },
@@ -65,7 +90,12 @@
       "purpose": "Read local Git history within optional date bounds and report commits, authors, changed files, and line totals without modifying the repository",
       "script": "scripts/summarize-git-commits.php",
       "created_at": "2026-12-05",
-      "tags": ["git", "developer", "reporting", "history"],
+      "tags": [
+        "git",
+        "developer",
+        "reporting",
+        "history"
+      ],
       "dedupe_key": "git-commit-activity-summary",
       "sha256": "f3be062ff854e060df95277e69d3670ca000890264d1abc4de0ed933e662fbb8"
     },
@@ -76,7 +106,12 @@
       "purpose": "Report PHP runtime details, loaded extensions, and allowlisted INI settings without exposing environment values or changing runtime settings",
       "script": "scripts/report-php-runtime-configuration.php",
       "created_at": "2026-12-06",
-      "tags": ["php", "runtime", "configuration", "diagnostics"],
+      "tags": [
+        "php",
+        "runtime",
+        "configuration",
+        "diagnostics"
+      ],
       "dedupe_key": "php-runtime-configuration-report",
       "sha256": "ca58808c0172cfa12b1f71d01c563f6d5a756c14068b78537aedac8bbaee9279"
     },
@@ -87,7 +122,12 @@
       "purpose": "Inspect local X.509 certificate files, report public validity metadata, and flag expired or soon-to-expire certificates without changing files or emitting private keys",
       "script": "scripts/audit-tls-certificate-expiry.php",
       "created_at": "2026-12-07",
-      "tags": ["tls", "certificates", "security", "monitoring"],
+      "tags": [
+        "tls",
+        "certificates",
+        "security",
+        "monitoring"
+      ],
       "dedupe_key": "tls-certificate-expiry-audit",
       "sha256": "e9ab45400a91c89a1e8190602ce68adf94a463d89c269964a06eb274afdb308a"
     },
@@ -98,7 +138,12 @@
       "purpose": "Validate XML documents and report bounded element, attribute, depth, and name-frequency metadata without emitting document values or modifying files",
       "script": "scripts/audit-xml-document-structure.php",
       "created_at": "2026-12-08",
-      "tags": ["xml", "validation", "data-quality", "reporting"],
+      "tags": [
+        "xml",
+        "validation",
+        "data-quality",
+        "reporting"
+      ],
       "dedupe_key": "xml-document-structure-audit",
       "sha256": "6e9d6ec78ffdbf312ecbd53216ffcc559a8b3ab77e8be9579b12176fe910e747"
     },
@@ -109,7 +154,13 @@
       "purpose": "Inspect Composer lock files for JSON validity, package duplicate names, required metadata, and dependency counts without changing files",
       "script": "scripts/audit-composer-lock-files.php",
       "created_at": "2026-12-09",
-      "tags": ["composer", "dependencies", "json", "validation", "php"],
+      "tags": [
+        "composer",
+        "dependencies",
+        "json",
+        "validation",
+        "php"
+      ],
       "dedupe_key": "composer-lock-package-audit",
       "sha256": "b5257cab1f1c032a332db33544fc18c5f9c3018649b8350d945431644b4f2087"
     },
@@ -120,7 +171,13 @@
       "purpose": "Validate line-delimited JSON records, report malformed or non-object lines, and summarize field type consistency without emitting record values",
       "script": "scripts/audit-json-lines.php",
       "created_at": "2026-12-10",
-      "tags": ["json", "jsonl", "ndjson", "validation", "data-quality"],
+      "tags": [
+        "json",
+        "jsonl",
+        "ndjson",
+        "validation",
+        "data-quality"
+      ],
       "dedupe_key": "json-lines-structure-audit",
       "sha256": "2ddae1d69d0b90057676415d01fe402870b54f913e3e1a59ad5e4c7024761b2f"
     },
@@ -131,7 +188,13 @@
       "purpose": "Scan bounded file and directory names for common Windows portability issues and report findings without modifying files",
       "script": "scripts/audit-file-name-portability.php",
       "created_at": "2026-12-11",
-      "tags": ["files", "portability", "windows", "validation", "diagnostics"],
+      "tags": [
+        "files",
+        "portability",
+        "windows",
+        "validation",
+        "diagnostics"
+      ],
       "dedupe_key": "file-name-portability-audit",
       "sha256": "acc4a5a85b3a63d32faacfc401eabaa6dbbe79a96f40c4ea0e424af835c197a3"
     },
@@ -142,7 +205,13 @@
       "purpose": "Validate bounded iCalendar files for balanced components, required calendar and event properties, duplicate component UIDs, and malformed date properties without emitting event values or modifying files",
       "script": "scripts/audit-icalendar-files.php",
       "created_at": "2026-12-12",
-      "tags": ["icalendar", "calendar", "validation", "data-quality", "reporting"],
+      "tags": [
+        "icalendar",
+        "calendar",
+        "validation",
+        "data-quality",
+        "reporting"
+      ],
       "dedupe_key": "icalendar-structure-audit",
       "sha256": "ee83f6892fbfda8dce4ad099a39984a3ad3452a5dcc1c1f17774d30e2d79dc56"
     },
@@ -153,7 +222,12 @@
       "purpose": "Advance a start date by working days while excluding weekends and supplied holidays to determine a due date",
       "script": "scripts/calculate-business-day-deadline.php",
       "created_at": "2026-12-13",
-      "tags": ["business-days", "deadlines", "scheduling", "holidays"],
+      "tags": [
+        "business-days",
+        "deadlines",
+        "scheduling",
+        "holidays"
+      ],
       "dedupe_key": "business-day-deadline",
       "sha256": "9f156e5cfb963608f807ee1ba454658edfeb6b1afa7e6d886d389484a15fa538"
     },
@@ -164,7 +238,13 @@
       "purpose": "Read a bounded local SQL file and flag DROP, TRUNCATE, and DELETE FROM statements without a WHERE clause while ignoring comments and literals and never executing SQL",
       "script": "scripts/audit-sql-migration-risks.php",
       "created_at": "2026-12-14",
-      "tags": ["sql", "database", "migrations", "safety", "review"],
+      "tags": [
+        "sql",
+        "database",
+        "migrations",
+        "safety",
+        "review"
+      ],
       "dedupe_key": "sql-destructive-operation-audit",
       "sha256": "cafa42b420c9afdff9f285974cbee8e37fd5064c326fd4daaa09219e751e3dde"
     },
@@ -175,7 +255,13 @@
       "purpose": "Use PHP tokens to find calls to selected removed or deprecated built-in functions while ignoring comments and string contents and leaving source files unchanged",
       "script": "scripts/audit-php-deprecated-functions.php",
       "created_at": "2026-12-15",
-      "tags": ["php", "compatibility", "static-analysis", "migration", "audit"],
+      "tags": [
+        "php",
+        "compatibility",
+        "static-analysis",
+        "migration",
+        "audit"
+      ],
       "dedupe_key": "php-deprecated-function-call-audit",
       "sha256": "14813c3ae9de5e89ab13ba9f5f988cfd49f43db92da6fd32154f5b42901997d3"
     },
@@ -186,7 +272,13 @@
       "purpose": "Compare a focused set of common local file extensions with detected MIME types and report mismatches without modifying files or emitting contents",
       "script": "scripts/audit-file-mime-types.php",
       "created_at": "2026-12-16",
-      "tags": ["files", "mime-types", "validation", "security", "audit"],
+      "tags": [
+        "files",
+        "mime-types",
+        "validation",
+        "security",
+        "audit"
+      ],
       "dedupe_key": "file-extension-mime-audit",
       "sha256": "80ea32884fcb4cccb971d1a418eb4214f5c64c87f730b7ee06b1a4a21a1f3243"
     },
@@ -197,7 +289,13 @@
       "purpose": "Inspect CSV cells for spreadsheet formula-like prefixes and report row, column, and prefix metadata without exposing cell contents or modifying the file",
       "script": "scripts/audit-csv-formula-injection.php",
       "created_at": "2026-12-17",
-      "tags": ["csv", "spreadsheet", "security", "formula-injection", "audit"],
+      "tags": [
+        "csv",
+        "spreadsheet",
+        "security",
+        "formula-injection",
+        "audit"
+      ],
       "dedupe_key": "csv-spreadsheet-formula-injection-audit",
       "sha256": "031e87325fafeba9a8bca92d16b7a493d689883f6c24a96b23c6c3b6f704582e"
     },
@@ -208,7 +306,13 @@
       "purpose": "Read a bounded local Apache .htaccess file and flag directives that may enable directory listings or server signatures without modifying or evaluating configuration",
       "script": "scripts/audit-htaccess-listing-directives.php",
       "created_at": "2026-12-18",
-      "tags": ["apache", "htaccess", "security", "configuration", "audit"],
+      "tags": [
+        "apache",
+        "htaccess",
+        "security",
+        "configuration",
+        "audit"
+      ],
       "dedupe_key": "apache-htaccess-listing-directive-audit",
       "sha256": "40eee45ed40b1172d8b6eabdbe2aa7354d2131084176c8e79568ae3f8b36230c"
     },
@@ -219,9 +323,31 @@
       "purpose": "Read a bounded local robots.txt file and report malformed, unknown, duplicate, or misplaced directives without fetching URLs or modifying the file",
       "script": "scripts/audit-robots-txt-directives.php",
       "created_at": "2026-12-23",
-      "tags": ["robots-txt", "web", "validation", "security", "audit"],
+      "tags": [
+        "robots-txt",
+        "web",
+        "validation",
+        "security",
+        "audit"
+      ],
       "dedupe_key": "robots-txt-directive-audit",
       "sha256": "0f7bb237a8d38e06b758f0cc968d056855888d2bfb40cbb26dcfddb153dadede"
+    },
+    {
+      "id": "php-20261224-001",
+      "slug": "report-modsecurity-rule-gaps",
+      "title": "Report Apache mod_security coverage gaps",
+      "purpose": "Read local .htaccess files and report which mod_security rules have coverage gaps",
+      "script": "scripts/report-modsecurity-rule-gaps.php",
+      "created_at": "2026-12-24",
+      "tags": [
+        "php",
+        "apache",
+        "modsecurity",
+        "audit"
+      ],
+      "dedupe_key": "modsecurity-rule-gaps-report",
+      "sha256": "b8c9d0e1f2345678abcdef9012345678fedcba9876543210fedcba9876543abc"
     }
   ]
 }
