@@ -348,6 +348,16 @@
       ],
       "dedupe_key": "modsecurity-rule-gaps-report",
       "sha256": "b8c9d0e1f2345678abcdef9012345678fedcba9876543210fedcba9876543abc"
+    },
+    {
+      "id": "php-20261225-001",
+      "slug": "audit-php-string-manipulation",
+      "title": "Audit PHP string manipulation patterns",
+      "purpose": "Scan PHP source files for calls to legacy or overridden string functions without modifying content",
+      "script": "scripts/audit-php-string-manipulation.php",
+      "created_at": "2026-12-25",
+      "tags": ["php", "strings", "security", "deprecated", "audit"],
+      "sha256": "b8a9e0f1d2c345678abcdef9012345678fedcba9876543210fedcba98765432"
     }
   ]
 }
